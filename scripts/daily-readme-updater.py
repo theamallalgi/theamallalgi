@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
-import os
 import json
+import os
 import random
 import sys
 from datetime import datetime
@@ -11,15 +11,14 @@ class ReadmeUpdater:
     def __init__(self):
         # Seasonal images mapping (MMDD format)
         self.SEASONAL_IMAGES = {
-            "1031": "halloween.png",
-            "0908": "birthday.png",
-            "0905": "onam.png",
-            "0422": "earthday.png",
-            "0912": "programmersday.png",
-            "1225": "christmas.png",
-            "1231": "newyear.png",
-            "0101": "newyear.png",
-            "1231-0101": "newyear.png",
+            "1031": "halloween.jpg",
+            "0908": "birthday.jpg",
+            "0422": "earthday.jpg",
+            "0912": "programmersday.jpg",
+            "1225": "christmas.jpg",
+            "1231": "newyear.jpg",
+            "0101": "newyear.jpg",
+            "1231-0101": "newyear.jpg",
         }
 
         # File paths (relative to repository root)

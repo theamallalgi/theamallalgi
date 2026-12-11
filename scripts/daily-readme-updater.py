@@ -26,7 +26,7 @@ class ReadmeUpdater:
         self.README_PATH = os.path.join(os.path.dirname(self.SCRIPT_DIR), "README.md")
         self.QUOTES_PATH = os.path.join(self.SCRIPT_DIR, "data", "quotes.json")
 
-    def get_seasonal_image(self, default_image="header.png"):
+    def get_seasonal_image(self, default_image="header.jpg"):
         """
         Get the appropriate seasonal image based on current date.
         Returns default_image if no seasonal image matches.

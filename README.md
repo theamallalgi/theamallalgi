@@ -18,6 +18,6 @@
 <summary>you can see everything (below)</summary>
 
 ### GitHub Stats
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=theamallalgi&theme=solarized-dark&hide_border=true&short_numbers=true&date_format=j%2Fn%5B%2FY%5D)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=theamallalgi&theme=solarized-dark&hide_border=true&border_radius=0&short_numbers=true&date_format=M%20j%5B%2C%20Y%5D&card_width=1000&card_height=250&stroke=001014)](https://git.io/streak-stats)
 > i post small code blocks here: [theamallalgi/gists](https://gist.github.com/theamallalgi)
 </details>

@@ -1,9 +1,9 @@
-![HEADER](https://github.com/theamallalgi/TheAmalLalgi/blob/main/dependencies/header.jpg?raw=true)
+![HEADER](https://github.com/theamallalgi/TheAmalLalgi/blob/main/dependencies/christmas.jpg?raw=true)
 
 <!-- > <a href="https://github.com/" target='_blank'>github</a> > <a href="https://theamallalgi.pages.dev" target='_blank'>theamallalgi</a> > <a href="https://github.com/theamallalgi" target='_blank'>profile</a> > <a href="https://github.com/theamallalgi/theamallalgi/readme.md" target='_blank'>readme.md</a> -->
 
 > [!NOTE]
-> On days like these, kids like you should be playing Nintendo games.
+> Merry Christmas! [ it's christmas for god's sake, chill with the fam! ]
 
 ### My other socials
 [![Instagram](https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram1.svg)](https://instagram.com/theamallalgi)

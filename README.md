@@ -1,9 +1,9 @@
-![HEADER](https://github.com/theamallalgi/TheAmalLalgi/blob/main/dependencies/newyear.jpg?raw=true)
+![HEADER](https://github.com/theamallalgi/TheAmalLalgi/blob/main/dependencies/header.jpg?raw=true)
 
 <!-- > <a href="https://github.com/" target='_blank'>github</a> > <a href="https://theamallalgi.pages.dev" target='_blank'>theamallalgi</a> > <a href="https://github.com/theamallalgi" target='_blank'>profile</a> > <a href="https://github.com/theamallalgi/theamallalgi/readme.md" target='_blank'>readme.md</a> -->
 
 > [!NOTE]
-> Happy New Year! [ another new year to slack of eh? ]
+> Honestly, I think the computer is doing most of the work here.
 
 ### My other socials
 [![Instagram](https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram1.svg)](https://instagram.com/theamallalgi)
